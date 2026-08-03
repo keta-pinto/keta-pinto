@@ -1,9 +1,10 @@
 # 💻 Keta Pinto
 
-**`Desenvolvedor FullStack`**
+**`FullStack Developer`**
 
-I'm a Software Engineering student and currently a Full-Stack Web Developer. I'm passionate about technology and enjoy building scalable, user-focused web applications.
+I'm a Software Engineering student, from Angola - Luanda, and currently a Full-Stack Web Developer. I'm passionate about technology and enjoy building scalable, user-focused web applications.
 I'm always learning new technologies, improving my skills, and working on projects that help me grow as a developer. Please, visit my website and dive into my story.
+<br>
 🌐 Portfolio: https://portifoliokpsp.site.je
 
 <div>
@@ -21,7 +22,7 @@ I'm always learning new technologies, improving my skills, and working on projec
 
 ---
 
-### 🛠️ Linguagens e Tecnologias
+### 🛠️ Tech Stack
 
 <img 
     align="left" 
